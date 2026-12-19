@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sample-001",
+    "name": "YOUR_MUID",
+    "message": "Built a Feedback Portal with Next.js! Excited to explore full-stack development and API integration.",
+    "rating": 5,
+    "category": "General",
+    "createdAt": "2026-12-19T10:00:00.000Z"
+  }
+]
